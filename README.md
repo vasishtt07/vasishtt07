@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vasishtt SG
 
-<!--
-**vasishtt07/vasishtt07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics and Communication Engineering student at NIT Calicut with interests in AI, data analytics, and software development.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Machine Learning
+- Data Analysis (Pandas, NumPy)
+- SQL
+- Git
+- Data Visualization
+
+## Projects
+
+### Customer Churn Prediction
+Machine learning model using Random Forest to predict telecom customer churn.
+
+### AI Business Insight Dashboard
+Interactive analytics dashboard built with Python and Streamlit to visualize sales data and business insights.
+
+### Hotel Management System
+Web-based hotel booking platform built using React and MySQL.
+
+## Contact
+
+Email: vasishttsg@gmail.com
